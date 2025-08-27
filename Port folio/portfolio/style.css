@@ -1,0 +1,397 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0e0e0e;
+  color: #fff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #111;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ff3c3c;
+}
+
+header nav a {
+  margin: 0 15px;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #ff3c3c;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  margin-top: 10px;
+  margin-right: 15px;
+  background: #ff3c3c;
+  border-radius: 6px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #fff;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #ff3c3c;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #aaa;
+}
+
+.hero-img {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-img img {
+  width: 280px;
+  border-radius: 50%;
+  border: 4px solid #ff3c3c;
+}
+
+.socials {
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+  gap: 20px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  transition: 0.3s;
+  text-decoration: none;
+  color: #fff;
+}
+
+.social-btn img {
+  width: 22px;
+  height: 22px;
+}
+
+/* LinkedIn Button */
+.social-btn.linkedin {
+  box-shadow: 0 4px 12px rgba(10,102,194,0.5);
+}
+
+.social-btn.linkedin:hover {
+  background: #004182;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(10,102,194,0.7);
+}
+
+/* GitHub Button */
+.social-btn.github {
+    box-shadow: 0 4px 12px rgba(10,102,194,0.5);
+}
+
+.social-btn.github:hover {
+  background: #004182;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.7);
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about img {
+  width: 220px;
+  border-radius: 12px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+/* Skills */
+/* Skills */
+.skills {
+  padding: 60px;
+}
+
+.skills h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.skill {
+  margin: 35px 0;
+  text-align: center;
+}
+
+/* keep labels within bar width */
+.skill-header {
+  width: 70%;              /* same as bar */
+  margin: 0 auto 6px auto; /* center like bar */
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.skill-header .percent {
+  color: #ff3c3c;
+}
+
+/* bar itself */
+.skill-bar {
+  width: 70%;
+  margin: auto;
+  background: #1a1a1a;
+  border-radius: 8px;
+  height: 10px;               /* thinner by default */
+  overflow: hidden;
+  position: relative;
+  transition: height 0.3s ease; /* smooth expand */
+}
+
+.skill-bar:hover {
+  height: 20px;               /* expand to full height on hover */
+}
+
+/* red bar fill */
+.skill-bar span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #ff3c3c;
+  border-radius: 8px;
+  transition: width 1.8s ease-in-out, height 0.3s ease;
+}
+
+
+/* Services / Resume / Projects */
+/* Resume Timeline */
+.resume {
+  padding: 60px;
+}
+
+.resume h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+.timeline {
+  position: relative;
+  margin: auto;
+  width: 80%;
+  border-left: 3px solid #ff3c3c; /* vertical line */
+  padding-left: 30px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -12px;
+  top: 5px;
+  width: 20px;
+  height: 20px;
+  background: #ff3c3c;
+  border-radius: 50%;
+  border: 3px solid #0e0e0e;
+}
+
+.timeline-content {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-5px);
+}
+
+/* Projects */
+.projects {
+  padding: 60px;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.project-list {
+  display: flex;
+  justify-content: center;
+}
+
+.project-card {
+  background: #1a1a1a;
+  border-radius: 16px;
+  overflow: hidden;
+  max-width: 650px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.6);
+}
+
+.project-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.project-content {
+  padding: 20px;
+  text-align: left;
+}
+
+.project-content h3 {
+  margin-bottom: 10px;
+  color: #ff3c3c;
+}
+
+.project-content p {
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.project-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.project-buttons .btn {
+  flex: 1;
+  text-align: center;
+}
+
+
+
+/* Contact */
+.contact {
+  padding: 60px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+form {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input,
+form textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1a1a1a;
+  color: #fff;
+}
+
+form textarea {
+  min-height: 120px;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 250px;
+  text-align: left;
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.contact-info p {
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  background: #111;
+  text-align: center;
+  color: #aaa;
+}

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thousuf Ahammed Shaik | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Thousuffolio</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#resume">Resume</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn">Let’s Talk</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm <span>Thousuf</span><br>Full-Stack Developer Based in Vijayawada</h1>
+      <p>Passionate about full-stack development and DSA, with a strong commitment to continuous learning.</p>
+      <a href="#contact" class="btn">Hire Me</a>
+      <!-- Resume download -->
+      <a href="resume.pdf" class="btn btn-outline" download>Download CV</a>
+    </div>
+    <div class="hero-img">
+      <img src="OIP.jpg" alt="Thousuf">
+    </div>
+  </section>
+
+<!-- Socials -->
+<div class="socials">
+  <a href="https://linkedin.com/in/shaik-thousuf-ahammed-51110b312" class="social-btn linkedin" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"> LinkedIn
+  </a>
+  <a href="https://github.com/thousuf" class="social-btn github" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub"> GitHub
+  </a>
+</div>
+
+
+  <!-- About -->
+  <section class="about">
+    <img src="OIP.jpeg" alt="About Me">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>I'm Thousuf Ahammed Shaik, a Computer Science Engineering student at NIMRA College. I love building modern web applications using MERN Stack and solving real-world problems with efficient algorithms. I’m eager to apply my knowledge in professional environments and grow as a developer.</p>
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </section>
+
+  <!-- Skills -->
+<section class="skills" id="skills">
+  <h2>My Skills</h2>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span class="label">Java</span>
+      <span class="percent">90%</span>
+    </div>
+    <div class="skill-bar"><span data-width="90%"></span></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span class="label">C</span>
+      <span class="percent">80%</span>
+    </div>
+    <div class="skill-bar"><span data-width="80%"></span></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span class="label">HTML / CSS / JavaScript</span>
+      <span class="percent">95%</span>
+    </div>
+    <div class="skill-bar"><span data-width="95%"></span></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span class="label">MERN Stack</span>
+      <span class="percent">85%</span>
+    </div>
+    <div class="skill-bar"><span data-width="85%"></span></div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-header">
+      <span class="label">Data Structures & Algorithms</span>
+      <span class="percent">75%</span>
+    </div>
+    <div class="skill-bar"><span data-width="75%"></span></div>
+  </div>
+</section>
+
+<!-- Script -->
+<script>
+  // Animate skill bars on scroll
+  const skillsSection = document.querySelector('.skills');
+  const skillBars = document.querySelectorAll('.skill-bar span');
+
+  function showProgress() {
+    skillBars.forEach(bar => {
+      const value = bar.getAttribute('data-width');
+      bar.style.width = value;
+    });
+  }
+
+  function hideProgress() {
+    skillBars.forEach(bar => {
+      bar.style.width = 0;
+    });
+  }
+
+  window.addEventListener('scroll', () => {
+    const sectionPos = skillsSection.getBoundingClientRect().top;
+    const screenPos = window.innerHeight / 1.3;
+
+    if(sectionPos < screenPos) {
+      showProgress();
+    } else {
+      hideProgress();
+    }
+  });
+</script>
+
+  <!-- Resume -->
+  <!-- Resume -->
+<section class="resume" id="resume">
+  <h2>Education & Experience</h2>
+
+  <div class="timeline">
+
+    <!-- Education -->
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>B.Tech CSE</h3>
+        <span class="timeline-date">2022 – 2026 | NIMRA College of Engineering & Technology</span>
+        <p>Pursuing Bachelor of Technology in Computer Science and Engineering, Vijayawada.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Intermediate</h3>
+        <span class="timeline-date">2019 – 2021 | KBN Jr College</span>
+        <p>Completed Intermediate education in Vijayawada.</p>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Java Programming Intern</h3>
+        <span class="timeline-date">May 2025 – Jul 2025 | Excelar</span>
+        <p>Worked on core Java projects, improved object-oriented programming skills.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>AI-ML Virtual Internship</h3>
+        <span class="timeline-date">Apr 2025 – Jun 2025 | Eduskills (Remote)</span>
+        <p>Learned and applied machine learning concepts to real-world problems.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Full-Stack Java Training</h3>
+        <span class="timeline-date">6 Weeks | Excelar</span>
+        <p>Hands-on training in Full-Stack Java development.</p>
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>Certifications</h3>
+        <span class="timeline-date">2024 – 2025</span>
+        <ul>
+          <li>Artificial Intelligence – CODSOFT</li>
+          <li>Python Programming – CODTECH ITSOLUTIONS</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Projects -->
+<!-- Projects -->
+<section class="projects" id="projects">
+  <h2>Projects</h2>
+  <div class="project-list">
+
+    <!-- Weather App Project -->
+    <div class="project-card">
+      <img src="https://picsum.photos/600/350" alt="Weather App">
+      <div class="project-content">
+        <h3>🌦️ Weather App</h3>
+        <p>
+          A responsive Weather App built using HTML, CSS, and JavaScript.  
+          It integrates real-time weather APIs to provide accurate forecasts 
+          with a clean and user-friendly UI.
+        </p>
+        <div class="project-buttons">
+          <a href="https://github.com/thousuf/Weather" target="_blank" class="btn">View Code</a>
+          <a href="#" class="btn btn-outline">Live Demo</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <div class="contact-container">
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+      <div class="contact-info">
+        <p><strong>Email:</strong> <a href="mailto:22231a0561.thousufahammed@gmail.com">22231a0561.thousufahammed@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:89777700613">89777700613</a></p>
+        <p><strong>Location:</strong> Vijayawada, India</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Thousuf Ahammed Shaik. All Rights Reserved.
+  </footer>
+</body>
+</html>
